@@ -1,0 +1,729 @@
+{
+  "date": "2026-12-22 KST",
+  "headline": "수주는 회복, 실행·법률 리스크는 잔존",
+  "reason": "예산·12월 수주는 견조하나 한화 안전정상화와 LIG 입찰제한 본안이 핵심이다.",
+  "next_check": "한화 대전공장 인허가·가동률, LIG 본안 일정·현금회수, 4Q 실적",
+  "investor_view": "주가 낙폭은 사업위험과 분리해야 한다. 한화는 대전사업장 정상화와 지상방산 마진 회복, LIG는 입찰제한 본안과 현금회수 확인 시 위험 완화를 조건부로 판단할 수 있다.",
+  "industry_axes": [
+    {
+      "id": "orders",
+      "status": "GREEN",
+      "coverage": "sufficient",
+      "change": "unavailable",
+      "meaning": "국내 양산과 유럽·미국 수출 계약이 이어지고 양사 수주잔고도 장기 매출 기반을 유지한다.",
+      "stress": false,
+      "event_ids": [
+        "E1",
+        "E2",
+        "E5",
+        "E8",
+        "E12"
+      ],
+      "items": [
+        {
+          "label": "한화 지상방산 수주잔고",
+          "value": "35.0조원·수출 74%",
+          "observed_at": "2026-09-30",
+          "note": "전년 말 37.2조원보다 감소했지만 미국·스페인·크로아티아 신규 계약과 12월 국내 양산 계약이 추가됐다.",
+          "source_ids": [
+            "S4",
+            "S9"
+          ],
+          "included": true
+        },
+        {
+          "label": "LIG 수주잔고",
+          "value": "24.54조원",
+          "observed_at": "2026-09-30",
+          "note": "3분기 말 기준 약 5년 이상의 매출 기반이며 12월 약 8,000억원 규모 계약이 이어졌다.",
+          "source_ids": [
+            "S10",
+            "S15",
+            "S16",
+            "S17"
+          ],
+          "included": true
+        },
+        {
+          "label": "한화 30mm 차륜형대공포 3차 양산",
+          "value": "8,611.7억원",
+          "observed_at": "2026-12-18",
+          "note": "방위사업청 계약이며 종료일은 2032년 12월 30일이다.",
+          "source_ids": [
+            "S9"
+          ],
+          "included": true
+        },
+        {
+          "label": "LIG 12월 주요 계약",
+          "value": "약 7,996억원",
+          "observed_at": "2026-12-17",
+          "note": "TMMR 2,524억원, 장거리레이더 2,558.6억원, 위성 탑재체 2,337.1억원, 기뢰탐색체 577.8억원의 합계다.",
+          "source_ids": [
+            "S12",
+            "S15",
+            "S16",
+            "S17"
+          ],
+          "included": true
+        }
+      ]
+    },
+    {
+      "id": "budget",
+      "status": "GREEN",
+      "coverage": "sufficient",
+      "change": "unavailable",
+      "meaning": "2027년 한국 국방예산과 방위력개선비가 증가했고 NATO 중장기 지출 확대 약속도 유지된다.",
+      "stress": false,
+      "event_ids": [
+        "E3",
+        "E4"
+      ],
+      "items": [
+        {
+          "label": "2027년 한국 국방예산",
+          "value": "72조6,559억원·전년 대비 +7.3%",
+          "observed_at": "2026-12-02",
+          "note": "국회 본회의에서 확정됐으며 정부안보다 6,218억원 순감됐다.",
+          "source_ids": [
+            "S1"
+          ],
+          "included": true
+        },
+        {
+          "label": "2027년 방위력개선비",
+          "value": "22조2,864억원",
+          "observed_at": "2026-12-02",
+          "note": "전력운영비보다 높은 증가율로 첨단전력·양산 기반을 뒷받침한다.",
+          "source_ids": [
+            "S1"
+          ],
+          "included": true
+        },
+        {
+          "label": "NATO 방위비 약속",
+          "value": "2035년까지 GDP 5%",
+          "observed_at": "2026-06-29",
+          "note": "핵심 국방 3.5%와 안보 관련 1.5%를 포함하며 유럽 수요의 중장기 배경이다.",
+          "source_ids": [
+            "S2"
+          ],
+          "included": true
+        },
+        {
+          "label": "수출승인·통제의 신규 부정 변화",
+          "value": null,
+          "observed_at": "2026-12-22",
+          "note": "양사 핵심 수출계약을 훼손하는 신규 공개 조치는 확인하지 못했다.",
+          "source_ids": [],
+          "included": false
+        }
+      ]
+    },
+    {
+      "id": "execution",
+      "status": "YELLOW",
+      "coverage": "partial",
+      "change": "unavailable",
+      "meaning": "산업 전체 차질은 확인되지 않았지만 한화 안전사고와 일부 공급·인도 일정 변동을 감시해야 한다.",
+      "stress": false,
+      "event_ids": [
+        "E6",
+        "E7",
+        "E10"
+      ],
+      "items": [
+        {
+          "label": "한화 대전사업장 특별감독",
+          "value": "위반 473건·189건 사법처리 방침",
+          "observed_at": "2026-10-01",
+          "note": "한 회사의 안전·생산 리스크이며 산업 전체로 확대하지 않았다.",
+          "source_ids": [
+            "S6"
+          ],
+          "included": true
+        },
+        {
+          "label": "한화 대전사업장 작업중지",
+          "value": "부분 작업중지 해제 승인",
+          "observed_at": "2026-11-30",
+          "note": "재가동 준비 단계이며 대체 세척공실의 관계기관 최종 인허가와 가동률 상승이 남았다.",
+          "source_ids": [
+            "S7"
+          ],
+          "included": true
+        },
+        {
+          "label": "한화 3분기 납품 일정",
+          "value": "주요 물량 4분기 집중",
+          "observed_at": "2026-10-29",
+          "note": "폴란드 K9·천무 인도가 4분기에 집중돼 분기 변동성이 확대됐다.",
+          "source_ids": [
+            "S3",
+            "S4"
+          ],
+          "included": true
+        },
+        {
+          "label": "산업 전반 납기 실패·품질 취소",
+          "value": null,
+          "observed_at": "2026-12-22",
+          "note": "산업 전체에 적용할 검증된 대규모 취소나 납기 실패는 확인하지 못했다.",
+          "source_ids": [],
+          "included": false
+        }
+      ]
+    },
+    {
+      "id": "profitability",
+      "status": "YELLOW",
+      "coverage": "partial",
+      "change": "unavailable",
+      "meaning": "수주 기반과 별개로 납품 믹스, 개발비, 환율, 금융비용과 현금회수의 분기 변동성이 커졌다.",
+      "stress": true,
+      "event_ids": [
+        "E7",
+        "E9"
+      ],
+      "items": [
+        {
+          "label": "한화 지상방산 3분기 영업이익률",
+          "value": "1.7%",
+          "observed_at": "2026-09-30",
+          "note": "납품 공백과 일회성 비용 영향으로 전년 동기 27.1%에서 크게 하락했다.",
+          "source_ids": [
+            "S3",
+            "S4"
+          ],
+          "included": true
+        },
+        {
+          "label": "한화 항공우주 RSP 손익",
+          "value": "-2,270억원",
+          "observed_at": "2026-09-30",
+          "note": "GTF 엔진 인도 증가에 따른 RSP 손실이 항공우주 수익성을 압박했다.",
+          "source_ids": [
+            "S5"
+          ],
+          "included": true
+        },
+        {
+          "label": "LIG 3분기 영업이익률",
+          "value": "6.3%",
+          "observed_at": "2026-09-30",
+          "note": "영업이익 676억원으로 전년 동기 대비 24.6% 감소했고 개발비·충당금·환영향이 반영됐다.",
+          "source_ids": [
+            "S10",
+            "S25"
+          ],
+          "included": true
+        },
+        {
+          "label": "산업 전체 평균 마진·현금흐름",
+          "value": null,
+          "observed_at": "2026-12-22",
+          "note": "공통 기준의 산업 집계가 없어 양사 사례를 산업 전체 수익성 악화로 단정하지 않았다.",
+          "source_ids": [],
+          "included": false
+        }
+      ]
+    }
+  ],
+  "holdings": [
+    {
+      "id": "hanwha_aerospace",
+      "name": "한화에어로스페이스",
+      "status": "ORANGE",
+      "change": "unavailable",
+      "reason": "수주와 작업중지 해제는 긍정적이나 중대재해 후속조치·마진·순차입금 부담이 남았다.",
+      "event_ids": [
+        "E1",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ],
+      "items": [
+        {
+          "label": "최근 핵심 수주",
+          "value": "30mm 차륜형대공포 8,611.7억원",
+          "observed_at": "2026-12-18",
+          "note": "국내 양산 계약으로 장기 매출 가시성을 보강했다.",
+          "source_ids": [
+            "S9"
+          ],
+          "included": true
+        },
+        {
+          "label": "지상방산 수주잔고",
+          "value": "35.0조원",
+          "observed_at": "2026-09-30",
+          "note": "수출 비중은 74%이며 스페인 K9 계약은 당시 수주잔고에 미반영됐다.",
+          "source_ids": [
+            "S4"
+          ],
+          "included": true
+        },
+        {
+          "label": "3분기 연결 실적",
+          "value": "매출 6조943억원·영업이익 4,520억원",
+          "observed_at": "2026-09-30",
+          "note": "전년 동기 대비 각각 6%, 46% 감소했고 지상방산 영업이익률은 1.7%였다.",
+          "source_ids": [
+            "S3",
+            "S4"
+          ],
+          "included": true
+        },
+        {
+          "label": "대전사업장 안전·생산",
+          "value": "부분 작업중지 해제·정상화 진행",
+          "observed_at": "2026-11-30",
+          "note": "5명 사망 사고 후 특별감독에서 다수 위반이 적발됐으며 최종 인허가와 가동률 확인이 필요하다.",
+          "source_ids": [
+            "S6",
+            "S7"
+          ],
+          "included": true
+        },
+        {
+          "label": "순차입금",
+          "value": "9조8,527억원·전년 말 대비 +119%",
+          "observed_at": "2026-09-30",
+          "note": "한화오션 등 연결 범위와 투자 확대가 반영됐으나 금융비용과 현금창출 확인이 필요하다.",
+          "source_ids": [
+            "S5"
+          ],
+          "included": true
+        },
+        {
+          "label": "신규 수출 실행계약",
+          "value": "미국 K9MH·스페인 K9·크로아티아 천무",
+          "observed_at": "2026-09-30",
+          "note": "수출지역 다변화는 긍정적이나 시제품·장기계약은 후속 본계약과 이행을 구분해야 한다.",
+          "source_ids": [
+            "S4",
+            "S8"
+          ],
+          "included": true
+        }
+      ]
+    },
+    {
+      "id": "lig_nex1",
+      "name": "LIG디펜스앤에어로스페이스(구 LIG넥스원)",
+      "status": "ORANGE",
+      "change": "unavailable",
+      "reason": "12월 수주는 회복됐지만 입찰제한 본안·3분기 수익성·현금유출 불확실성이 크다.",
+      "event_ids": [
+        "E2",
+        "E9",
+        "E10",
+        "E11",
+        "E12"
+      ],
+      "items": [
+        {
+          "label": "3분기 연결 실적",
+          "value": "매출 1조713억원·영업이익 676억원",
+          "observed_at": "2026-09-30",
+          "note": "전년 동기 대비 매출은 2.1% 증가했지만 영업이익은 24.6% 감소했다.",
+          "source_ids": [
+            "S10"
+          ],
+          "included": true
+        },
+        {
+          "label": "수주잔고",
+          "value": "24조5,400억원",
+          "observed_at": "2026-09-30",
+          "note": "장기 성장 기반은 유지되지만 3분기 말까지 신규 수주 속도는 기대보다 낮았다.",
+          "source_ids": [
+            "S10"
+          ],
+          "included": true
+        },
+        {
+          "label": "공공입찰 제한 처분",
+          "value": "24개월·집행정지 중",
+          "observed_at": "2026-11-17",
+          "note": "1심 선고일부터 30일까지 효력이 정지되며 패소 시 이후 제재가 현실화할 수 있다.",
+          "source_ids": [
+            "S13",
+            "S14"
+          ],
+          "included": true
+        },
+        {
+          "label": "12월 연속 수주",
+          "value": "약 7,996억원",
+          "observed_at": "2026-12-17",
+          "note": "집행정지 이후 TMMR·장거리레이더·위성 탑재체·기뢰탐색체 계약을 확보했다.",
+          "source_ids": [
+            "S12",
+            "S15",
+            "S16",
+            "S17"
+          ],
+          "included": true
+        },
+        {
+          "label": "영업활동 현금흐름",
+          "value": "1조1,832억원 순유출",
+          "observed_at": "2026-09-30",
+          "note": "계약자산과 운전자본 회수 속도가 단기 재무 위험의 핵심 점검 항목이다.",
+          "source_ids": [
+            "S18"
+          ],
+          "included": true
+        },
+        {
+          "label": "현금및현금성자산",
+          "value": "245억원",
+          "observed_at": "2026-09-30",
+          "note": "2025년 말 1,252억원에서 감소했다.",
+          "source_ids": [
+            "S18"
+          ],
+          "included": true
+        },
+        {
+          "label": "시설자금 우선주 증자",
+          "value": "5,319.7억원·납입일 2027-06-30",
+          "observed_at": "2026-11-06",
+          "note": "구미·김천 증설 자금이지만 당초 2026년 11월 납입에서 연기돼 실제 조달 완료를 확인해야 한다.",
+          "source_ids": [
+            "S19"
+          ],
+          "included": true
+        }
+      ]
+    }
+  ],
+  "price": {
+    "as_of": "2026-12-21 KRX 정규장",
+    "hanwha_close": 699000,
+    "hanwha_high_52w": 1655000,
+    "hanwha_drawdown_pct": -57.76,
+    "lig_close": 418500,
+    "lig_high_52w": 1118000,
+    "lig_drawdown_pct": -62.57,
+    "defense_etf_close": 23765,
+    "kospi_close": 5290.34,
+    "hanwha_eps_2026": 30866,
+    "hanwha_per_2026": 22.65,
+    "lig_eps_2026": 14027,
+    "lig_per_2026": 29.84,
+    "interpretation": "양사와 방산 ETF 모두 고점 대비 깊은 조정권이지만 낙폭만으로 저평가나 매수신호를 뜻하지 않는다. 한화는 3분기 납품·안전비용과 레버리지, LIG는 실적 추정 하향·법률·현금흐름이 동반돼 가격 조정과 이익 훼손을 분리해 봐야 한다.",
+    "source_ids": [
+      "S20",
+      "S21",
+      "S22",
+      "S23",
+      "S24",
+      "S25"
+    ]
+  },
+  "events": [
+    {
+      "id": "E1",
+      "date": "2026-12-18",
+      "target": "hanwha_aerospace",
+      "direction": "positive",
+      "title": "30mm 차륜형대공포 3차 양산 계약",
+      "summary": "방위사업청과 8,611.7억원 계약을 체결했으며 계약 종료일은 2032년 12월 30일이다.",
+      "source_ids": [
+        "S9"
+      ]
+    },
+    {
+      "id": "E2",
+      "date": "2026-12-16",
+      "target": "lig_nex1",
+      "direction": "positive",
+      "title": "다목적실용위성 8호 탑재체 개발 수주",
+      "summary": "한국항공우주연구원과 2,337.1억원 규모 계약을 체결했다.",
+      "source_ids": [
+        "S15"
+      ]
+    },
+    {
+      "id": "E3",
+      "date": "2026-12-02",
+      "target": "industry",
+      "direction": "positive",
+      "title": "2027년 국방예산 국회 확정",
+      "summary": "총지출 72조6,559억원으로 전년 대비 7.3% 증가했다.",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "id": "E4",
+      "date": "2026-06-29",
+      "target": "industry",
+      "direction": "positive",
+      "title": "NATO 5% 방위투자 약속 재확인",
+      "summary": "회원국은 2035년까지 GDP 5%를 국방·안보 관련 지출에 투자하기로 했다.",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "id": "E5",
+      "date": "2026-12-09",
+      "target": "hanwha_aerospace",
+      "direction": "positive",
+      "title": "노르웨이 K9 포탑 시뮬레이터 계약",
+      "summary": "노르웨이 국방물자청과 727억원 규모 계약을 체결해 MRO·훈련 사업 확대 기반을 마련했다.",
+      "source_ids": [
+        "S8"
+      ]
+    },
+    {
+      "id": "E6",
+      "date": "2026-11-30",
+      "target": "hanwha_aerospace",
+      "direction": "positive",
+      "title": "대전사업장 부분 작업중지 해제",
+      "summary": "노동당국이 해제를 승인했으나 대체 시설의 최종 인허가와 순차적 재가동이 남았다.",
+      "source_ids": [
+        "S7"
+      ]
+    },
+    {
+      "id": "E7",
+      "date": "2026-10-29",
+      "target": "hanwha_aerospace",
+      "direction": "negative",
+      "title": "3분기 지상방산 수익성 급락",
+      "summary": "지상방산 영업이익률이 1.7%로 하락했고 연결 영업이익은 전년 동기 대비 46% 감소했다.",
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "id": "E8",
+      "date": "2026-09-30",
+      "target": "hanwha_aerospace",
+      "direction": "positive",
+      "title": "유럽·미국 수출 지역 다변화",
+      "summary": "미국 K9MH 시제품, 스페인 K9, 크로아티아 천무 계약을 확보했다.",
+      "source_ids": [
+        "S4"
+      ]
+    },
+    {
+      "id": "E9",
+      "date": "2026-11-06",
+      "target": "lig_nex1",
+      "direction": "negative",
+      "title": "3분기 영업이익 컨센서스 하회",
+      "summary": "영업이익 676억원으로 전년 동기 대비 24.6% 감소했고 순이익은 적자 전환했다.",
+      "source_ids": [
+        "S10",
+        "S25"
+      ]
+    },
+    {
+      "id": "E10",
+      "date": "2026-11-17",
+      "target": "lig_nex1",
+      "direction": "mixed",
+      "title": "24개월 입찰제한 집행정지",
+      "summary": "당장 국내 입찰은 유지됐지만 처분취소 본안소송 결과에 따라 제재가 재개될 수 있다.",
+      "source_ids": [
+        "S13",
+        "S14"
+      ]
+    },
+    {
+      "id": "E11",
+      "date": "2026-11-06",
+      "target": "lig_nex1",
+      "direction": "negative",
+      "title": "우선주 증자 납입 일정 연기",
+      "summary": "시설자금 5,319.7억원의 납입일이 2027년 6월 30일로 변경됐다.",
+      "source_ids": [
+        "S19"
+      ]
+    },
+    {
+      "id": "E12",
+      "date": "2026-12-14",
+      "target": "lig_nex1",
+      "direction": "positive",
+      "title": "TMMR 후속양산 계약",
+      "summary": "방위사업청과 2,524억원 규모 계약을 체결했으며 2028년까지 양산한다.",
+      "source_ids": [
+        "S12"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "name": "대한민국 정책브리핑·국방부 2027년 국방예산 확정",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?amp%3Bperiod=&endDate=2026-12-05&newsId=156792063&pageIndex=1&repCode=A00005&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98&srchWord=&startDate=2025-12-05",
+      "published_at": "2026-12-03"
+    },
+    {
+      "id": "S2",
+      "name": "NATO Defence investment and 5% commitment",
+      "url": "https://www.nato.int/en/what-we-do/introduction-to-nato/defence-expenditures-and-natos-5-commitment",
+      "published_at": "2026-06-29"
+    },
+    {
+      "id": "S3",
+      "name": "한화에어로스페이스 2026년 3분기 실적 보도자료",
+      "url": "https://m.hanwhaaerospace.com/kor/media/newsroom/view.do?seq=664",
+      "published_at": "2026-10-29"
+    },
+    {
+      "id": "S4",
+      "name": "한화에어로스페이스 3Q26 IR 지상방산",
+      "url": "https://www.hanwhaaerospace.com/files/down.do?id=e969ea1a-efe8-4cdf-a480-709b8c409843#page=10",
+      "published_at": "2026-10-29"
+    },
+    {
+      "id": "S5",
+      "name": "한화에어로스페이스 3Q26 IR 재무·항공우주",
+      "url": "https://www.hanwhaaerospace.com/files/down.do?id=e969ea1a-efe8-4cdf-a480-709b8c409843#page=8",
+      "published_at": "2026-10-29"
+    },
+    {
+      "id": "S6",
+      "name": "고용노동부 한화에어로스페이스 대전사업장 특별감독 결과",
+      "url": "https://admin.korea.kr/briefing/pressReleaseView.do?newsId=156783946&pWise=mSub&pWiseSub=C5",
+      "published_at": "2026-10-01"
+    },
+    {
+      "id": "S7",
+      "name": "연합뉴스 한화 대전사업장 작업중지 해제",
+      "url": "https://www.yna.co.kr/view/AKR20261201060500003?section=market-plus%2Fdisclosure",
+      "published_at": "2026-12-01"
+    },
+    {
+      "id": "S8",
+      "name": "한화에어로스페이스 노르웨이 K9 시뮬레이터 계약",
+      "url": "https://m.hanwhaaerospace.com/kor/media/newsroom/view.do?seq=681",
+      "published_at": "2026-12-10"
+    },
+    {
+      "id": "S9",
+      "name": "한화에어로스페이스 30mm 차륜형대공포 계약 공시 추출",
+      "url": "https://dartbrief.com/disclosures/20261221800290",
+      "published_at": "2026-12-21"
+    },
+    {
+      "id": "S10",
+      "name": "LIG Defense&Aerospace 2026년 3분기 잠정실적",
+      "url": "https://www.ligdefenseaerospace.com/ir/irResourceView.do?bbs_no=7470",
+      "published_at": "2026-11-06"
+    },
+    {
+      "id": "S11",
+      "name": "LIG Defense&Aerospace 공시 목록",
+      "url": "https://www.ligdefenseaerospace.com/ir/posting.do",
+      "published_at": null
+    },
+    {
+      "id": "S12",
+      "name": "LIG D&A TMMR 후속양산 계약",
+      "url": "https://www.ligdefenseaerospace.com/news/nex1newsList.do",
+      "published_at": "2026-12-14"
+    },
+    {
+      "id": "S13",
+      "name": "LIG D&A 거래처와의 거래중단 정정공시 추출",
+      "url": "https://samara.kr/disclosure/20261117800492",
+      "published_at": "2026-11-17"
+    },
+    {
+      "id": "S14",
+      "name": "연합뉴스 LIG D&A 입찰제한 집행정지",
+      "url": "https://www.yna.co.kr/view/AKR20261117147551003?section=industry%2Fheavy-chemistry",
+      "published_at": "2026-11-17"
+    },
+    {
+      "id": "S15",
+      "name": "LIG D&A 다목적실용위성 8호 탑재체 계약",
+      "url": "https://www.betanews.net/article/view/beta202612170088",
+      "published_at": "2026-12-17"
+    },
+    {
+      "id": "S16",
+      "name": "LIG D&A 장거리레이더 양산 계약",
+      "url": "https://www.hankyung.com/article/202612162811L",
+      "published_at": "2026-12-16"
+    },
+    {
+      "id": "S17",
+      "name": "LIG D&A 수중자율기뢰탐색체 계약 공시 추출",
+      "url": "https://kospicy.com/en/filings/f/20261208800001",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "S18",
+      "name": "LIG D&A 2026년 3분기 보고서 미러",
+      "url": "https://financialfilings.com/filings/lig-nex1-co-ltd/interim-quarterly-report/2026/76256169/",
+      "published_at": "2026-11-16"
+    },
+    {
+      "id": "S19",
+      "name": "LIG D&A 우선주 유상증자 정정공시 추출",
+      "url": "https://dartbrief.com/disclosures/20261106000234",
+      "published_at": "2026-11-06"
+    },
+    {
+      "id": "S20",
+      "name": "한화에어로스페이스 KRX 시세",
+      "url": "https://todaystk.kr/stock/012450/price",
+      "published_at": "2026-12-21"
+    },
+    {
+      "id": "S21",
+      "name": "LIG D&A KRX 시세",
+      "url": "https://todaystk.kr/stock/079550/price",
+      "published_at": "2026-12-21"
+    },
+    {
+      "id": "S22",
+      "name": "TIGER K방산&우주 시세",
+      "url": "https://stockradar.kr/stock/463250",
+      "published_at": "2026-12-21"
+    },
+    {
+      "id": "S23",
+      "name": "KOSPI 시세",
+      "url": "https://alphasquare.co.kr/home/stock-information?code=kospi",
+      "published_at": "2026-12-21"
+    },
+    {
+      "id": "S24",
+      "name": "한화에어로스페이스 2026 컨센서스",
+      "url": "https://stockradar.kr/stock/012450",
+      "published_at": "2026-12-21"
+    },
+    {
+      "id": "S25",
+      "name": "LIG D&A 컨센서스 및 실적 전망",
+      "url": "https://markets.hankyung.com/stock/079550/consensus",
+      "published_at": "2026-12-17"
+    }
+  ],
+  "data_gaps": [
+    "2026년 4분기 확정 실적과 연말 수주잔고는 기준일 현재 미공개다.",
+    "한화 대전사업장의 최종 인허가 완료일과 정상 가동률은 공개자료로 확인되지 않았다.",
+    "LIG 입찰제한 처분취소 본안소송의 1심 선고 일정은 확인되지 않았다.",
+    "LIG가 2026년 12월 18일 공시한 자본인정채무증권의 금액·금리 등 원문 세부조건은 확인하지 못해 평가에서 제외했다.",
+    "2026E EPS는 공개 컨센서스 집계치로 기관별 추정 편차가 크며 확정 실적이 아니다.",
+    "52주 고점은 시세 제공처의 장중 고가 기준을 사용했으며 수정주가·종가 기준 고점과 차이가 날 수 있다."
+  ],
+  "generated_at": "2026-12-22T13:01:38+09:00",
+  "api_response_id": "resp_0e263aba87a6072b016b29f5b973a887d295ccc53fd58de22a",
+  "industry_risk": "YELLOW",
+  "price_regime": "깊은 조정"
+}
